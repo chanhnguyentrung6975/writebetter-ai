@@ -8,3 +8,15 @@ h1 { font-family: Georgia, serif; font-weight: 500; font-size: clamp(2rem, 6vw, 
 textarea { width: 100%; min-height: 18rem; padding: 1.5rem; border: 1px solid #a7b3aa; border-radius: .4rem; resize: vertical; background: #fffef9; color: inherit; font: 1.15rem/1.7 Georgia, serif; }
 textarea:focus-visible { outline: 2px solid #426951; }
 footer { margin-top: .65rem; color: #475d51; font-size: .9rem; }
+main { width: min(75rem, 92%); }
+.workspace { display: grid; grid-template-columns: minmax(0, 2fr) minmax(16rem, 1fr); gap: clamp(2rem, 5vw, 5rem); margin: clamp(2rem, 7vw, 5rem) 0; }
+.workspace section { margin: 0; }
+aside { border-left: 1px solid #b5c1b9; padding-left: 1.5rem; }
+h2 { margin: .4rem 0 1rem; font: 500 1.6rem Georgia, serif; }
+article { padding: 1rem 0; border-top: 1px solid #cbd3cc; overflow-wrap: anywhere; }
+article p { margin: .6rem 0; }
+small { color: #426951; font-weight: 650; }
+button { cursor: pointer; padding: .4rem .75rem; border: 1px solid #a7b3aa; border-radius: .35rem; background: #fffef9; color: inherit; margin-right: .4rem; font: inherit; }
+button:hover { background: #e4ebe4; }
+.locate { text-decoration: underline dotted; padding: 0; border: 0; background: transparent; }
+@media (max-width: 700px) { .workspace { grid-template-columns: 1fr; } aside { padding: 0; border: 0; } }

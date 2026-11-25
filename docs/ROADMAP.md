@@ -7,4 +7,4 @@
 5. Reliability and performance. Measure latency, usage and correction quality. Bound timeouts and public usage.
 6. Public demo. Prepare deployment, screenshots, reproducible examples, licensing and release documentation.
 
-Current implementation covers milestone 1.
+Version 0.2.0 brings live checking into the interactive prototype. Local dictionary and rule checks, individual apply and dismiss actions, and selecting an occurrence are implemented. Persistent inline decorations and bulk acceptance are pending.
