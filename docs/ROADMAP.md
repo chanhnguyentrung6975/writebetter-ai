@@ -1,0 +1,10 @@
+# Roadmap
+
+1. Foundation. Local writing surface, tooling, tests and engineering notes.
+2. Interactive prototype. Demonstrate sample text, inline highlights and accept, dismiss and accept-all actions using fixture suggestions.
+3. Model integration. Validate requests and responses, version the prompt, and call the model on the server.
+4. Reliable edits. Test repeated phrases, overlaps, Unicode, concurrent edits and stale requests.
+5. Reliability and performance. Measure latency, usage and correction quality. Bound timeouts and public usage.
+6. Public demo. Prepare deployment, screenshots, reproducible examples, licensing and release documentation.
+
+Current implementation covers milestone 1.

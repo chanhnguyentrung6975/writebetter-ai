@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f6f0; color: #192d28; font-family: "DM Sans", system-ui, sans-serif; }
+main { width: min(54rem, 92%); margin: 0 auto; }
+header { padding: 1.5rem 0; font-weight: 700; border-bottom: 1px solid #b5c1b9; }
+header span { color: #426951; }
+section { margin: clamp(2rem, 8vw, 5rem) 0; }
+h1 { font-family: Georgia, serif; font-weight: 500; font-size: clamp(2rem, 6vw, 3.25rem); margin: 0 0 1.25rem; }
+textarea { width: 100%; min-height: 18rem; padding: 1.5rem; border: 1px solid #a7b3aa; border-radius: .4rem; resize: vertical; background: #fffef9; color: inherit; font: 1.15rem/1.7 Georgia, serif; }
+textarea:focus-visible { outline: 2px solid #426951; }
+footer { margin-top: .65rem; color: #475d51; font-size: .9rem; }
