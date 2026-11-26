@@ -2,8 +2,8 @@
 
 The foundation runs as one Next.js application. The page owns a plain-text draft in React state. The pure countWriting function segments text with Intl.Segmenter. Whitespace contributes to the character count. The draft exists only in page memory.
 
-## Planned analysis flow
+## Sentence review
 
-Future model integration must preserve the live typing interaction and associate each response with a draft snapshot. The route will validate input, call the provider, and validate structured suggestions containing the original text, replacement, category, explanation and adjacent context. Application code will resolve each suggestion against the snapshot. The editor will discard results for a superseded draft and apply only verified, unambiguous ranges.
+At request time the server selects the local editor or Gemini editor based on the presence of GEMINI_API_KEY. The browser segments the draft into completed sentences and sends one eligible sentence at a time to POST /api/review-sentence. The server validates the input, calls Gemini generateContent with a response schema and validates the completed reply. Only the sentence is transmitted. The browser reuses results for identical text in the current session and derives each occurrence’s position from the current draft before applying a change.
 
-The mock prototype will exercise the same suggestion shape before provider integration. Choose the editor representation after testing repeated text and paragraph boundaries.
+Provider failures pause the queue until the writer retries. Without a configured key the existing local dictionary worker handles word-level feedback.

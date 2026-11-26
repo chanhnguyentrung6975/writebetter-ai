@@ -8,3 +8,5 @@
 6. Public demo. Prepare deployment, screenshots, reproducible examples, licensing and release documentation.
 
 Version 0.2.0 brings live checking into the interactive prototype. Local dictionary and rule checks, individual apply and dismiss actions, and selecting an occurrence are implemented. Persistent inline decorations and bulk acceptance are pending.
+
+Version 0.3.0 integrates Gemini sentence review for local use. Credentialed latency and quality measurements and public deployment checks remain pending.
